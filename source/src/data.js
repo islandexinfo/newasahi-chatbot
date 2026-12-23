@@ -68,7 +68,7 @@
         ja: "お支払いは、事前の銀行振込またはクレジットカード決済で承っております。\n・銀行振込：ご予約確定後にお送りするお振込先へお振込みください。\n・クレジットカード：ご予約確定後に、決済用のQRコードをお送りいたします。\nお支払いの期限は、お申し込みから1週間以内です。\nなお、Airbnbからのご予約は、Airbnbでのお支払いとなります。",
         en: "Please pay in advance by bank transfer or credit card.\n・Bank transfer: We will send you our bank details after your booking is confirmed.\n・Credit card: After your booking is confirmed, we will send you a QR code for card payment.\nPlease complete payment within one week of making your booking.\nIf you booked through Airbnb, payment is made on Airbnb."
       },
-      kw: { ja: ["支払", "払い", "振込", "振り込", "かーど", "くれじっと", "クレジット", "決済", "QR", "期限", "現金"], en: ["pay", "bank", "transfer", "card", "credit", "cash", "deadline", "qr"] } },
+      kw: { ja: ["支払", "払い", "振込", "振り込", "かーど", "カード", "くれじっと", "クレジット", "クレカ", "決済", "QR", "期限", "現金"], en: ["pay", "bank", "transfer", "card", "credit", "cash", "deadline", "qr"] } },
     { id: "y4", cat: "yoyaku", top: 1,
       q: { ja: "キャンセル料は？", en: "What is the cancellation policy?" },
       a: {
@@ -82,7 +82,7 @@
         ja: "最大5名様までご宿泊いただけます。布団を使うお子様も人数に含めてご予約ください。\n大人と同じ布団で寝る（添い寝の）小さなお子様は、人数に含めなくて大丈夫です。",
         en: "Up to 5 people can stay. Please include children who use their own futon in the number of guests.\nYoung children who share a futon with an adult do not need to be counted."
       },
-      kw: { ja: ["何人", "人数", "定員", "最大", "何名", "5名", "五人", "添い寝", "大人数"], en: ["how many", "people", "guests", "capacity", "maximum", "max"] } },
+      kw: { ja: ["何人", "人数", "定員", "最大", "何名", "5名", "5人", "五人", "泊まれ", "添い寝", "大人数"], en: ["how many", "people", "guests", "capacity", "maximum", "max"] } },
     { id: "y6", cat: "yoyaku",
       q: { ja: "姉妹店はある？", en: "Do you have sister properties?" },
       a: {
@@ -90,6 +90,13 @@
         en: "Yes. Please consider them depending on your group size and travel style.\n・[Villa Sanahama](https://villa-sanahama.com/): a large whole-house rental in Sarahama, Irabu Island (up to 20 people).\n・[Guesthouse ONE Miyakojima (Japanese)](https://onemiyakojima.jp/): a guesthouse near Nishizato Street in central Miyakojima."
       },
       kw: { ja: ["姉妹", "系列", "ほかの宿", "他の宿", "大人数", "さなはま", "サナハマ", "ONE", "わん", "ゲストハウス"], en: ["sister", "other propert", "sanahama", "guesthouse", "one", "bigger group"] } },
+    { id: "y7", cat: "yoyaku",
+      q: { ja: "ペットと一緒に泊まれる？", en: "Can we bring pets?" },
+      a: {
+        ja: "申し訳ございませんが、ペットを連れてのご宿泊はお受けしておりません。ご理解いただけますと幸いです。",
+        en: "We are sorry, but pets are not allowed at Villa New Asahi. Thank you for your understanding."
+      },
+      kw: { ja: ["ペット", "ぺっと", "犬と", "犬を", "犬連れ", "愛犬", "いぬ", "猫", "ねこ", "わんちゃん", "動物を連れ"], en: ["pet", "dog", "cat", "animal"] } },
     /* --- 滞在中のこと --- */
     { id: "s1", cat: "stay", top: 1,
       q: { ja: "チェックイン・チェックアウトの時間は？", en: "What are the check-in and check-out times?" },
@@ -97,7 +104,7 @@
         ja: "チェックインは15:00から、チェックアウトは10:00までです。10時以降は清掃が入りますので、それまでにご退出をお願いいたします。\n鍵はキーボックスでお渡しするセルフチェックインです。暗証番号は、ご予約ごとにお知らせいたします。\n早めのチェックインやお荷物の預かりは、事前にご相談ください（当日のご相談ですと、対応できない場合がございます）。",
         en: "Check-in is from 15:00 (3 PM), and check-out is by 10:00 (10 AM). Cleaning starts at 10:00, so please leave by then.\nCheck-in is self check-in with a key box. We will send you the code for each booking.\nIf you would like to check in early or leave your luggage, please ask us in advance (we may not be able to help if you ask on the day)."
       },
-      kw: { ja: ["ちぇっくいん", "ちぇっくあうと", "チェックイン", "チェックアウト", "何時", "時間", "到着", "早く", "遅く", "荷物", "あーりー", "鍵", "キーボックス", "セルフ"], en: ["check-in", "check in", "checkin", "check-out", "check out", "checkout", "what time", "arrive", "early", "luggage", "key", "self"] } },
+      kw: { ja: ["ちぇっくいん", "ちぇっくあうと", "チェックイン", "チェックアウト", "何時", "時間", "到着", "早く", "遅く", "荷物", "預け", "預か", "あーりー", "鍵", "キーボックス", "セルフ"], en: ["check-in", "check in", "checkin", "check-out", "check out", "checkout", "what time", "arrive", "early", "luggage", "key", "self"] } },
     { id: "s2", cat: "stay", top: 1,
       q: { ja: "スタッフはいる？困ったときの連絡先は？", en: "Are there staff on site? Who should we contact if we need help?" },
       a: {
@@ -225,6 +232,13 @@
         en: "We have a first-aid kit, cleaning supplies, yoga mats, a picnic tarp, mosquito coils, a lighter, tissues and more.\nThere are also some items you can use at the beach, so please check them at the house."
       },
       kw: { ja: ["備品", "ほかに", "他に", "ヨガマット", "ブルーシート", "海遊び", "シュノーケル", "浮き輪", "マリン", "救急箱"], en: ["other items", "supplies", "yoga", "tarp", "beach", "snorkel", "float", "equipment"] } },
+    { id: "r9", cat: "room", top: 1,
+      q: { ja: "Wi-Fiはある？", en: "Is there Wi-Fi?" },
+      a: {
+        ja: "はい、無料のWi-Fiをご利用いただけます。\nパスワードは、館内でご案内しております。わからない場合は、[公式LINE]({line})かお電話（{tel}）でお気軽にお問い合わせください。",
+        en: "Yes, free Wi-Fi is available.\nThe password is shown inside the villa. If you cannot find it, please contact us on [LINE]({line}) or call us at 0980-79-9233 (from outside Japan: +81-980-79-9233)."
+      },
+      kw: { ja: ["wifi", "Wi-Fi", "わいふぁい", "ワイファイ", "ネット", "インターネット", "回線", "パスワード"], en: ["wifi", "wi-fi", "internet", "password", "wireless"] } },
     /* --- アクセス・駐車場 --- */
     { id: "a1", cat: "acc", top: 1,
       q: { ja: "場所・行き方は？", en: "Where is the house and how do I get there?" },
@@ -240,6 +254,20 @@
         en: "Yes, there is free parking in front of the house."
       },
       kw: { ja: ["駐車", "ちゅうしゃ", "車", "くるま", "パーキング", "レンタカー"], en: ["park", "car", "rental car"] } },
+    { id: "a3", cat: "acc",
+      q: { ja: "空港への送迎はある？", en: "Do you offer airport pickup?" },
+      a: {
+        ja: "申し訳ございませんが、空港への送迎は行っておりません。\n宮古空港からは車で約8分です。レンタカーかタクシーのご利用をおすすめいたします（無料の駐車場がございます）。",
+        en: "We are sorry, but we do not offer airport pickup or drop-off.\nMiyako Airport is about 8 minutes away by car. We recommend a rental car or a taxi (free parking is available)."
+      },
+      kw: { ja: ["送迎", "そうげい", "迎え", "むかえ", "送り", "タクシー", "たくしー", "バス"], en: ["pickup", "pick up", "pick-up", "shuttle", "transfer", "taxi", "bus"] } },
+    { id: "a4", cat: "acc", top: 1,
+      q: { ja: "近くにスーパーやコンビニはある？", en: "Are there supermarkets or convenience stores nearby?" },
+      a: {
+        ja: "はい、車で数分のところにございます。\n・[ファミリーマート宮古上地店](https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E3%83%88+%E5%AE%AE%E5%8F%A4%E4%B8%8A%E5%9C%B0%E5%BA%97)：一番近いコンビニです（24時間営業）。\n・[Aコープ下地店](https://www.google.com/maps/search/?api=1&query=A%E3%82%B3%E3%83%BC%E3%83%97+%E4%B8%8B%E5%9C%B0%E5%BA%97)：近くのスーパーです。島の野菜やお弁当もございます（日曜定休）。\n品ぞろえの多い大型スーパーは、平良の市街地方面（車で10〜15分ほど）にございます。\n・[マックスバリュ宮古南店](https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%90%E3%83%AA%E3%83%A5+%E5%AE%AE%E5%8F%A4%E5%8D%97%E5%BA%97)（24時間営業）\n・[サンエー宮古島シティ](https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%B3%E3%82%A8%E3%83%BC%E5%AE%AE%E5%8F%A4%E5%B3%B6%E3%82%B7%E3%83%86%E3%82%A3)\n※営業時間は変わることがございますので、お出かけ前にご確認ください。",
+        en: "Yes, there are a few stores within a few minutes by car.\n・[FamilyMart Miyako Uechi](https://www.google.com/maps/search/?api=1&query=FamilyMart+Miyako+Uechi): the nearest convenience store (open 24 hours).\n・[A Coop Shimoji](https://www.google.com/maps/search/?api=1&query=A+Coop+Shimoji+Miyakojima): a nearby supermarket with local vegetables and bento boxes (closed on Sundays).\nFor a wider selection, there are large supermarkets toward central Hirara (about 10 to 15 minutes by car).\n・[MaxValu Miyako Minami](https://www.google.com/maps/search/?api=1&query=MaxValu+Miyako+Minami) (open 24 hours)\n・[San-A Miyakojima City](https://www.google.com/maps/search/?api=1&query=San-A+Miyakojima+City)\n*Opening hours may change, so please check before you go."
+      },
+      kw: { ja: ["スーパー", "すーぱー", "コンビニ", "こんびに", "買い物", "かいもの", "買い出し", "ファミマ", "ファミリーマート", "マックスバリュ", "サンエー", "コープ", "食材", "お弁当", "弁当", "ATM", "お酒"], en: ["supermarket", "grocer", "convenience", "store", "shop", "shopping", "familymart", "food", "atm", "buy"] } },
     /* --- 周辺・おすすめ --- */
     { id: "o1", cat: "osusume", top: 1,
       q: { ja: "近くに牧場がある？", en: "Is there a farm nearby?" },
