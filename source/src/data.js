@@ -8,7 +8,7 @@
   var UI = {
     ja: {
       title: 'Villa New Asahi', sub: 'チャット相談｜ちはる', staff: 'スタッフ', name: 'ちはる',
-      logNote: 'いただいたご質問は、回答をよりよくするために記録しております。お名前やお電話番号などは入力しないようお願いいたします。', launcher: 'チャットで相談', placeholder: '質問を入力（例：駐車場）', send: '送信', close: '閉じる',
+      greetReply: 'こんにちは。ご質問を入力いただくか、下のボタンからお選びください。', thanksReply: 'どういたしまして。ほかにもお知りになりたいことがございましたら、お気軽にどうぞ。', logNote: 'いただいたご質問は、回答をよりよくするために記録しております。お名前やお電話番号などは入力しないようお願いいたします。', launcher: 'チャットで相談', placeholder: '質問を入力（例：駐車場）', send: '送信', close: '閉じる',
       lang: '言語', home: '最初に戻る',
       welcome: 'ようこそ', chooseLang: 'ご利用の言語を選んでください', soon: '準備中',
       greet: 'こんにちは。ヴィラニューアサヒのスタッフ、ちはるです。\n知りたいことをボタンから選ぶか、下の欄に質問を入力してください。',
@@ -24,7 +24,7 @@
     },
     en: {
       title: 'Villa New Asahi', sub: 'Chat | Staff Chiharu', staff: 'Staff', name: 'Chiharu',
-      logNote: 'Questions are recorded to help us improve our answers. Please do not enter your name, phone number or other personal details.', launcher: 'Chat with us', placeholder: 'Type a question (e.g. parking)', send: 'Send', close: 'Close',
+      greetReply: 'Hello! Please type your question or choose a topic below.', thanksReply: 'You\'re welcome. If there is anything else you would like to know, please feel free to ask.', logNote: 'Questions are recorded to help us improve our answers. Please do not enter your name, phone number or other personal details.', launcher: 'Chat with us', placeholder: 'Type a question (e.g. parking)', send: 'Send', close: 'Close',
       lang: 'Language', home: 'Start over',
       welcome: 'Welcome', chooseLang: 'Please choose your language', soon: 'Coming soon',
       greet: 'Hi! I\'m Chiharu, a staff member at Villa New Asahi.\nPlease choose a topic below or type your question.',
@@ -54,7 +54,7 @@
         ja: "一棟まるごと貸切で、1泊13,000円です（税込）。5名様まで同じ料金で、人数による追加料金はございません。\n2027年2月1日以降のご宿泊は、1泊17,000円（宿泊税込み）に変わります。\n[予約フォーム]({book})で日程と人数を選ぶと、料金の目安が表示されます。",
         en: "The whole house is 13,000 yen per night (tax included). The price is the same for up to 5 people, with no extra charge per person.\nFor stays from February 1, 2027, the price will be 17,000 yen per night (including accommodation tax).\nSelect your dates and number of guests on the [booking form (Japanese)]({book}) to see an estimated price."
       },
-      kw: { ja: ["料金", "値段", "いくら", "価格", "金額", "宿泊費", "1泊", "一泊", "追加料金", "2027"], en: ["price", "cost", "how much", "rate", "fee", "per night"] } },
+      kw: { ja: ["料金", "値段", "いくら", "価格", "金額", "費用", "宿泊料", "代金", "宿泊費", "1泊", "一泊", "追加料金", "2027"], en: ["price", "cost", "how much", "rate", "fee", "per night"] } },
     { id: "y2", cat: "yoyaku", top: 1,
       q: { ja: "予約・空き状況の確認をしたい", en: "How do I book or check availability?" },
       a: {
